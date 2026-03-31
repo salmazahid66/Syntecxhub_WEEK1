@@ -1,0 +1,4 @@
+date,region,category,sales
+1970-01-01 00:00:00.000001200,South,Clothing,800.0
+1970-01-01 00:00:00.000001100,East,Electronics,1600.0
+1970-01-01 00:00:00.000001200,East,Electronics,1550.0
